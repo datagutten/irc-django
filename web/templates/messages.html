@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block title %}
+    {{ channel.network.name }} {{ channel.name }}
+{% endblock %}
+{% block content %}
+{#    <p class="irc-motd">{{ channel.network.motd|safe }}</p>#}
+    <pre>{{ channel.topic }}</pre>
+    <table class="table">
+        <thead>
+        <tr>
+            <th>Time</th>
+            <th>User</th>
+            <th>Message</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for message in messages %}
+            <tr>
+                <td>{{ message.received|date:"H:i" }}</td>
+                <td>{{ message.username }}</td>
+                <td>{{ message.message_encode|safe }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends 'bootstrap.html' %}
+{% load static %}
+
+{% load django_bootstrap5 %}
+
+{% block bootstrap5_extra_head %}
+    <link href="{% static 'web/irc-formatting.css' %}" rel="stylesheet">
+    <link href="{% static 'web/irc.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block bootstrap5_content %}
+    <div class="container">
+        <h1>{% block title %}(no title){% endblock %}</h1>
+
+        <ul class="nav nav-pills">
+            <li class="nav-item"><a class="nav-link" href="/">home</a></li>
+            <li class="nav-item"><a class="nav-link" href="{% url 'web:networks' %}">Networks</a></li>
+        </ul>
+
+        {% block content %}(no content){% endblock %}
+    </div>
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block title %}
+    {{ network.name }}
+{% endblock %}
+{% block content %}
+    <pre>{{ network.motd_plain|safe }}</pre>
+    <h2>Channels</h2>
+    <table class="table table-striped">
+        <thead>
+        <tr>
+            <th>Channel</th>
+            <th>Joined</th>
+            <th>Topic</th>
+            <th>Last message</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for channel in network.channels.all %}
+            <tr>
+                <td><a href="{% url 'web:channel' channel=channel.id %}">{{ channel.name }}</a></td>
+                <td>{{ channel.joined }}</td>
+                <td>{{ channel.topic }}</td>
+                <td>{{ channel.last_message.received|time:"H:i" }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

@@ -1,0 +1,66 @@
+/* Created with Google AI" */
+
+:root {
+  --irc-00: #ffffff; /* White */
+  --irc-01: #000000; /* Black */
+  --irc-02: #00007f; /* Blue (Navy) */
+  --irc-03: #009300; /* Green */
+  --irc-04: #ff0000; /* Red */
+  --irc-05: #7f0000; /* Brown (Maroon) */
+  --irc-06: #9c009c; /* Purple */
+  --irc-07: #fc7f00; /* Orange */
+  --irc-08: #ffff00; /* Yellow */
+  --irc-09: #00fc00; /* Light Green (Lime) */
+  --irc-10: #009393; /* Cyan (Teal) */
+  --irc-11: #00ffff; /* Light Cyan (Aqua) */
+  --irc-12: #0000fc; /* Light Blue (Royal) */
+  --irc-13: #ff00ff; /* Pink (Fuchsia) */
+  --irc-14: #7f7f7f; /* Grey */
+  --irc-15: #d2d2d2; /* Light Grey (Silver) */
+  --irc-99: inherit; /* Default / Transparent */
+}
+
+/* Foreground colors (^C<N>) */
+.irc-fg-00 { color: var(--irc-00); }
+.irc-fg-01 { color: var(--irc-01); }
+.irc-fg-02 { color: var(--irc-02); }
+.irc-fg-03 { color: var(--irc-03); }
+.irc-fg-04 { color: var(--irc-04); }
+.irc-fg-05 { color: var(--irc-05); }
+.irc-fg-06 { color: var(--irc-06); }
+.irc-fg-07 { color: var(--irc-07); }
+.irc-fg-08 { color: var(--irc-08); }
+.irc-fg-09 { color: var(--irc-09); }
+.irc-fg-10 { color: var(--irc-10); }
+.irc-fg-11 { color: var(--irc-11); }
+.irc-fg-12 { color: var(--irc-12); }
+.irc-fg-13 { color: var(--irc-13); }
+.irc-fg-14 { color: var(--irc-14); }
+.irc-fg-15 { color: var(--irc-15); }
+.irc-fg-99 { color: inherit; }
+
+/* Background colors (^C<FG>,<BG>) */
+.irc-bg-00 { background-color: var(--irc-00); }
+.irc-bg-01 { background-color: var(--irc-01); }
+.irc-bg-02 { background-color: var(--irc-02); }
+.irc-bg-03 { background-color: var(--irc-03); }
+.irc-bg-04 { background-color: var(--irc-04); }
+.irc-bg-05 { background-color: var(--irc-05); }
+.irc-bg-06 { background-color: var(--irc-06); }
+.irc-bg-07 { background-color: var(--irc-07); }
+.irc-bg-08 { background-color: var(--irc-08); }
+.irc-bg-09 { background-color: var(--irc-09); }
+.irc-bg-10 { background-color: var(--irc-10); }
+.irc-bg-11 { background-color: var(--irc-11); }
+.irc-bg-12 { background-color: var(--irc-12); }
+.irc-bg-13 { background-color: var(--irc-13); }
+.irc-bg-14 { background-color: var(--irc-14); }
+.irc-bg-15 { background-color: var(--irc-15); }
+.irc-bg-99 { background-color: transparent; }
+
+/* Formatting toggles */
+.irc-bold { font-weight: bold; }
+.irc-italic { font-style: italic; }
+.irc-underline { text-decoration: underline; }
+.irc-strikethrough { text-decoration: line-through; }
+.irc-monospace { font-family: monospace; }

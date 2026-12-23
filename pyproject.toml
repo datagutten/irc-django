@@ -1,0 +1,17 @@
+[project]
+name = "irc-django"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.1.4",
+    "django-bootstrap5>=26.4",
+    "irc>=20.5.0",
+    "mysqlclient>=2.3.2",
+    "gunicorn>=27.0.1",
+    "jaraco-classes>=3.4.0",
+]
+
+[dependency-groups]
+dev = [
+    "python-dotenv>=1.2.4",
+]

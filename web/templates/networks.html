@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block title %}Networks{% endblock %}
+
+{% block content %}
+    <table class="table table-striped">
+        <thead>
+        <tr>
+            <th>Network</th>
+            <th>Connected</th>
+            <th>Current server</th>
+            <th>Last event</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for network in networks %}
+            <tr>
+                <td><a href="{% url 'web:network' network=network.name %}">{{ network.name }}</a></td>
+                <td>{{ network.connected }}</td>
+                <td>{{ network.current_server }}</td>
+                <td>{{ network.events.first.time|time:"H:i" }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}
