@@ -18,8 +18,7 @@ def message_format_basic(message):
 
 
 def message_format(message):
-    check = message
-    matches_iter = re.finditer(r'\x03(\d{2})(?:,(\d{2}))?(.+?)(\x03|\x0f|$)', message)
+    matches_iter = re.finditer(r'\x03(\d{1,2})(?:,(\d{1,2}))?(.+?)(\x03|\x0f|$)', message)
     for matches in matches_iter:
         fg_color = matches.group(1)
         bg_color = matches.group(2)
