@@ -29,11 +29,11 @@ RUN addgroup --system app && adduser --system --group app
 WORKDIR /app
 
 # install dependencies
-RUN apt-get update && apt-get install -y --no-install-recommends default-libmysqlclient-dev
+RUN apt-get update && apt-get install -y --no-install-recommends default-libmysqlclient-dev && rm -rf /var/lib/apt/lists/*
 RUN pip install --upgrade pip
 
 COPY --from=builder /wheels /wheels
-RUN pip install --no-cache /wheels/*
+RUN pip install --no-cache /wheels/* && rm -R /wheels
 
 COPY . /app
 WORKDIR /app
