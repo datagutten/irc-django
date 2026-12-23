@@ -34,3 +34,13 @@ jobs:
           tags: |
             ghcr.io/datagutten/irc-django:latest
           labels: ${{ steps.meta.outputs.labels }}
+
+      - name: Build and push nginx Docker image
+        id: push_web
+        uses: docker/build-push-action@v7
+        with:
+          context: nginx
+          push: true
+          tags: |
+            ghcr.io/datagutten/irc-django:nginx
+          labels: ${{ steps.meta.outputs.labels }}
