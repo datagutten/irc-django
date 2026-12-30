@@ -13,5 +13,5 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "python-dotenv>=1.2.4",
+    "python-dotenv>=1.2.5",
 ]
